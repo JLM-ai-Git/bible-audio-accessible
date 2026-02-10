@@ -1,0 +1,7 @@
+# Dépendances pour le serveur Coqui TTS
+Flask==3.0.0
+Flask-CORS==4.0.0
+torch==2.1.2
+TTS==0.22.0
+scipy==1.11.4
+numpy==1.24.3
